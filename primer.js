@@ -12,6 +12,9 @@ function evaluarNumero() {
         case 3:
             mensaje = "Elegiste el número 3";
             break;
+        case 4:
+            mensaje = "otrodia";
+            break;
         default:
             mensaje = "Número fuera de rango";
     }
